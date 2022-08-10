@@ -1,10 +1,11 @@
 ### Connect to Redis local
 
-- In your shell, run:
+- In your shell, access your Redis server on k8s by running:
 
 ```sh
-kubectl port-forward svc/redis -n redis 6379:6379
+kubectl port-forward svc/redis -n <your-namespace> 6379:6379
 ```
+> We use `redis` namespace by default on k8s
 
 - Then you can access Redis on your localhost:6379
 
