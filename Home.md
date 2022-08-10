@@ -2,5 +2,5 @@ Welcome to the pipelines wiki! 👋
 
 Checkout docs &  gists for:
 
-- [Prefect](/prefect)
-- [Redis](/redis)
+- [Prefect](/Prefect)
+- [Redis](/Redis)
