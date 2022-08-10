@@ -2,5 +2,5 @@ Welcome to the pipelines wiki! 👋
 
 Checkout docs &  gists for:
 
-- [Prefect](/Prefect)
-- [Redis](/Redis)
+- [Prefect](https://github.com/prefeitura-rio/pipelines/wiki/Prefect)
+- [Redis](https://github.com/prefeitura-rio/pipelines/wiki/Redis)
