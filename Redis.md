@@ -1,18 +1,30 @@
-###
+### Connect to Redis local
+
+- In your shell, run:
+
+```sh
+kubectl port-forward svc/redis -n redis 6379:6379
 ```
-# conneect t
-# kubectl port-forward svc/redis -n redis 6379:6379
 
+- Then you can access Redis on your localhost:6379
+
+### Get Redis client (Python)
+
+```
 from redis_pal import RedisPal
+redis_client = RedisPal(host="...", port=XXXX)
+```
+
+- If running local, set:
+```
 redis_client = RedisPal(host="localhost", port=6379)
+```
 
-dataset_id = "br_rj_riodejaneiro_veiculos"
-table_id = "gps_sppo"
-mode = "prod"
+### Get/set Redis keys (Python)
 
-key = dataset_id + "." + table_id
-if mode == "dev":
-    key = f"{mode}.{key}"
-# get key
+```
+# get value from key
 redis_client.get(key)
+# set new value to key
+redis_client.set(key, value)
 ```
