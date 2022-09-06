@@ -23,11 +23,15 @@ redis_client = RedisPal(host="...", port=XXXX)
 redis_client = RedisPal(host="localhost", port=6379)
 ```
 
-### Get/set Redis keys (Python)
+### Manage Redis keys (Python)
+
+* Get value by key:
+```
+redis_client.get(key)
+```
+
+* Set new value/key (or change value already set on that key):
 
 ```
-# get value from key
-redis_client.get(key)
-# set new value to key
 redis_client.set(key, value)
 ```
